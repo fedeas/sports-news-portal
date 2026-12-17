@@ -1,8 +1,41 @@
 # Sports News Portal
 
+![tests](https://github.com/fedeas/sports-news-portal/actions/workflows/tests.yml/badge.svg)
+![PHP 8.4](https://img.shields.io/badge/PHP-8.4-777BB4?logo=php&logoColor=white)
+![Laravel 13](https://img.shields.io/badge/Laravel-13-FF2D20?logo=laravel&logoColor=white)
+![Livewire 4](https://img.shields.io/badge/Livewire-4-4E56A6)
+![Tailwind CSS 4](https://img.shields.io/badge/Tailwind_CSS-4-06B6D4?logo=tailwindcss&logoColor=white)
+![PHPStan level 7](https://img.shields.io/badge/PHPStan-level%207-2a5ea7)
+
 A Greek-language sports news site for Cyprus and Greece, built with Laravel, Livewire and Tailwind CSS. It has a public front end for readers and an admin panel where editors write and publish articles and manage teams, leagues, fixtures and standings.
 
 The site name, sections and competitions are configuration and seed data, so the same code can run any sports publication.
+
+![Front page with the main story, latest news and the league table](docs/screenshots/home.png)
+
+<table>
+  <tr>
+    <td width="50%"><img src="docs/screenshots/article.png" alt="Article page"></td>
+    <td width="50%"><img src="docs/screenshots/standings.png" alt="League standings"></td>
+  </tr>
+  <tr>
+    <td align="center"><sub>Article page with bylines and the sidebar</sub></td>
+    <td align="center"><sub>League standings with recent form</sub></td>
+  </tr>
+  <tr>
+    <td width="50%"><img src="docs/screenshots/admin-articles.png" alt="Admin article list"></td>
+    <td width="50%"><img src="docs/screenshots/home-dark.png" alt="Dark mode"></td>
+  </tr>
+  <tr>
+    <td align="center"><sub>Admin: articles with publishing status</sub></td>
+    <td align="center"><sub>Dark mode</sub></td>
+  </tr>
+</table>
+
+<p align="center"><img src="docs/screenshots/mobile.png" alt="Mobile front page" width="300"></p>
+<p align="center"><sub>Mobile-first front page</sub></p>
+
+<sub>Screenshots use the demo seeders (generated clubs, fixtures, articles and artwork). The site is in Greek, for readers in Cyprus and Greece.</sub>
 
 ## Features
 
@@ -49,7 +82,7 @@ The site name, sections and competitions are configuration and seed data, so the
 ## Getting started
 
 ```bash
-git clone https://github.com/<your-username>/sports-news-portal.git
+git clone https://github.com/fedeas/sports-news-portal.git
 cd sports-news-portal
 composer install
 npm install
